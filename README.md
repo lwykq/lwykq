@@ -6,6 +6,10 @@ Apps and mods. All free.
 
 <a href="https://github.com/lwykq/maximus"><img src="https://raw.githubusercontent.com/lwykq/maximus/main/pictures/hello.png" width="640" alt="Maximus, a pixel penguin next to a chat window"></a>
 
+**[Whenever](https://github.com/lwykq/whenever)** is new. You type one sentence, like "whenever I open Minecraft, mute Discord", and your PC does it from then on. For Windows.
+
+<a href="https://github.com/lwykq/whenever"><img src="https://raw.githubusercontent.com/lwykq/whenever/main/pictures/typed.png" width="640" alt="A sentence typed into Whenever, and how it understood it"></a>
+
 Also: [Squadfall](https://github.com/lwykq/squadfall), a lobby with your friends for Minecraft.
 
 [YouTube](https://www.youtube.com/@lwykq) · [Telegram](https://t.me/lwykqs)
