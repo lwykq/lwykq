@@ -1,27 +1,35 @@
-### lwykq
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="pictures/banner-still.webp">
+    <img src="pictures/banner.webp" width="824" alt="lwykq. Apps and mods, all free. The projects float around a black hole.">
+  </picture>
+</p>
 
-Apps and mods. All free.
+<p align="center">
+  <a href="https://www.youtube.com/@lwykq"><img src="pictures/youtube.png" height="40" alt="YouTube"></a>
+  &nbsp;
+  <a href="https://t.me/lwykqs"><img src="pictures/telegram.png" height="40" alt="Telegram"></a>
+</p>
 
-**[Orbit](https://github.com/lwykq/orbit)** is new. All your Claude chats as a galaxy around a black hole, and you can keep chatting in there. For Windows and Mac.
+<p align="center">
+  <a href="https://github.com/lwykq/orbit"><img src="pictures/orbit.webp" width="418" alt="Orbit: all your Claude chats as a galaxy around a black hole. Windows and Mac."></a>
+  <a href="https://github.com/lwykq/maximus-orbit"><img src="pictures/maximus-orbit.webp" width="418" alt="Maximus Orbit: a black hole on your screen that does stuff on your PC. Windows and Mac."></a>
+  <a href="https://github.com/lwykq/maximus"><img src="pictures/maximus.webp" width="418" alt="Maximus: a penguin that sits on your screen and does stuff on your PC. Windows."></a>
+  <a href="https://github.com/lwykq/culprit"><img src="pictures/culprit.webp" width="418" alt="Culprit: your PC lags, and it tells you who did it. Windows."></a>
+  <a href="https://github.com/lwykq/whenever"><img src="pictures/whenever.webp" width="418" alt="Whenever: type one sentence, and your PC does it from then on. Windows."></a>
+  <a href="https://github.com/lwykq/squadfall"><img src="pictures/squadfall.webp" width="418" alt="Squadfall: a lobby with your friends instead of the Minecraft menu. Minecraft Java."></a>
+</p>
 
-<a href="https://github.com/lwykq/orbit"><img src="https://raw.githubusercontent.com/lwykq/orbit/main/pictures/galaxy.webp" width="640" alt="The galaxy flies out of the black hole. Every star is a chat."></a>
+### Downloads
 
-**[Maximus Orbit](https://github.com/lwykq/maximus-orbit)** is new too. A little black hole that lives on your screen and does stuff on your PC. It matches Orbit. For Windows and Mac.
+| | Windows | Mac |
+|:--|:--|:--|
+| **[Orbit](https://github.com/lwykq/orbit)** | [Download](https://github.com/lwykq/orbit/releases/latest/download/Orbit-Setup.exe) | [Download](https://github.com/lwykq/orbit/releases/latest/download/Orbit.dmg) |
+| **[Maximus Orbit](https://github.com/lwykq/maximus-orbit)** | [Download](https://github.com/lwykq/maximus-orbit/releases/latest/download/Maximus-Orbit-Setup.exe) | [Apple chip](https://github.com/lwykq/maximus-orbit/releases/latest/download/Maximus-Orbit-Mac-Apple-Silicon.zip) or [Intel](https://github.com/lwykq/maximus-orbit/releases/latest/download/Maximus-Orbit-Mac-Intel.zip) |
+| **[Maximus](https://github.com/lwykq/maximus)** | [Download](https://github.com/lwykq/maximus/releases/latest/download/Maximus-Setup.exe) | [Untested version](https://github.com/lwykq/maximus#the-mac-version) |
+| **[Culprit](https://github.com/lwykq/culprit)** | [Download](https://github.com/lwykq/culprit/releases/latest/download/Culprit-Setup.exe) | |
+| **[Whenever](https://github.com/lwykq/whenever)** | [Download](https://github.com/lwykq/whenever/releases/latest/download/Whenever-Setup.exe) | |
 
-<a href="https://github.com/lwykq/maximus-orbit"><img src="https://raw.githubusercontent.com/lwykq/maximus-orbit/main/pictures/hello.png" width="640" alt="Maximus Orbit on a desktop, with a chat, his galaxy and the widgets"></a>
+Squadfall is a mod for Fabric, so [pick the file for your Minecraft version](https://github.com/lwykq/squadfall#install). Maximus also comes as an [add-on for the Claude app](https://github.com/lwykq/maximus-addon).
 
-**[Maximus](https://github.com/lwykq/maximus)** is a penguin that sits on your screen and does stuff on your PC. For Windows. The Mac version is untested.
-
-<a href="https://github.com/lwykq/maximus"><img src="https://raw.githubusercontent.com/lwykq/maximus/main/pictures/hello.png" width="640" alt="Maximus, a pixel penguin next to a chat window"></a>
-
-**[Culprit](https://github.com/lwykq/culprit)** is for when your PC lags. You press a key, and it tells you who did it. For Windows.
-
-<a href="https://github.com/lwykq/culprit"><img src="https://raw.githubusercontent.com/lwykq/culprit/main/pictures/verdict.gif" width="400" alt="Four apps in a police line-up. The light stops at the one that made the PC lag."></a>
-
-In **[Whenever](https://github.com/lwykq/whenever)** you type one sentence, like "whenever I open Minecraft, mute Discord", and your PC does it from then on. For Windows.
-
-<a href="https://github.com/lwykq/whenever"><img src="https://raw.githubusercontent.com/lwykq/whenever/main/pictures/typed.png" width="640" alt="A sentence typed into Whenever, and how it understood it"></a>
-
-Also: [Squadfall](https://github.com/lwykq/squadfall), a lobby with your friends for Minecraft.
-
-[YouTube](https://www.youtube.com/@lwykq) · [Telegram](https://t.me/lwykqs)
+<sub>Everything here is free, and the code is on each project's page. Orbit, Maximus and Maximus Orbit need your own Claude plan or API credit, and they aren't made by Anthropic. Squadfall isn't made by Mojang or Microsoft.</sub>
